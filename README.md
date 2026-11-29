@@ -1,62 +1,75 @@
-# 🧩 Unsupervised Machine Learning & Customer Segmentation Pipeline
+# Customer Segmentation & Unsupervised Pattern Discovery
 
-An unsupervised machine learning and algorithmic customer segmentation web application built with Python and Streamlit. This project implements K-Means clustering, Elbow Curve optimization, Silhouette analysis, and demographic profiling to identify behavioral cohorts without manual labeling.
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sohailahmed-bsrh-unsupervised-deep-learning-pipeline-app-butzaj.streamlit.app/)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![Status: Production](https://img.shields.io/badge/Status-Production%20Live-brightgreen.svg)](https://sohailahmed-bsrh-unsupervised-deep-learning-pipeline-app-butzaj.streamlit.app/)
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+## Executive Overview
+An unsupervised machine learning architecture utilizing dimensional reduction and clustering to uncover latent behavioral patterns in customer cohorts.
 
----
-
-## 🌟 Key Features
-
-- **Behavioral Cluster Visualizer:** Interactive 2D scatter plots mapping Annual Income against Spending Scores with dynamic $K$-means centroids and age scaling.
-- **Hyperparameter Tuning:** On-the-fly adjustment of cluster count ($K=2$ to $8$) with instant recalculation of Silhouette Coefficients.
-- **Live Customer Segment Classifier:** Real-time form predicting cluster assignment for new customer profiles with tailored persona marketing playbooks.
-- **Clustering Validation Suite:** Elbow Curve (Within-Cluster Sum of Squares) and Silhouette optimization diagnostics validating $K=5$ as the natural market partition.
+🔗 **Live Public Application:** [https://sohailahmed-bsrh-unsupervised-deep-learning-pipeline-app-butzaj.streamlit.app/](https://sohailahmed-bsrh-unsupervised-deep-learning-pipeline-app-butzaj.streamlit.app/)
 
 ---
 
-## 💻 Local Setup & Execution
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/sohailahmed-bsrh/unsupervised-deep-learning-pipeline.git
-   cd unsupervised-deep-learning-pipeline
-   ```
-
-2. **Create a virtual environment:**
-   ```bash
-   python -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
-   ```
-
-3. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. **Launch the Streamlit app:**
-   ```bash
-   streamlit run app.py
-   ```
+## Key Features & Analytics Capabilities
+- **Behavioral**: Behavioral Cluster Visualizer rendering 2D and 3D customer segmentation spaces.
+- **Live**: Live Customer Segment Classifier assigning new profiles to optimal clusters.
+- **Elbow**: Elbow Curve & Silhouette Optimization validating the mathematical number of clusters.
+- **Cross-Dataset**: Cross-Dataset support for both retail purchasing and banking demographic data.
+- **Methodology**: Methodology documentation outlining feature scaling, variance explained, and cluster traits.
 
 ---
 
-## 🚀 Deployment on Streamlit Community Cloud
+## Dataset & Model Specifications
 
-1. Fork or push this repository to your GitHub account (`https://github.com/sohailahmed-bsrh/unsupervised-deep-learning-pipeline`).
-2. Visit [share.streamlit.io](https://share.streamlit.io/) and log in with your GitHub account.
-3. Click **New app**.
-4. Select repository: `sohailahmed-bsrh/unsupervised-deep-learning-pipeline`
-5. Branch: `main`
-6. Main file path: `app.py`
-7. Click **Deploy!**
+- **Dataset Description:** Mall Customer Segmentation dataset (200 records) and Bank Marketing cohort data (11,162 records).
+- **Model Architecture & Methodology:** K-Means Clustering, Principal Component Analysis (PCA), and Hierarchical Agglomerative Clustering with Elbow and Silhouette optimization.
+- **Interface & Framework:** Built with Python, Streamlit, Plotly Express, and Scikit-Learn / Ultralytics.
 
 ---
 
-## 👤 Author
+## Local Setup & Installation
 
-**Sohail Ahmed**
-- **GitHub:** [@sohailahmed-bsrh](https://github.com/sohailahmed-bsrh)
-- **Portfolio:** [https://sohail.devsil.com](https://sohail.devsil.com)
+To run this application locally on your workstation:
+
+```bash
+# 1. Clone repository
+git clone https://github.com/sohailahmed-bsrh/unsupervised-deep-learning-pipeline.git
+cd unsupervised-deep-learning-pipeline
+
+# 2. Create and activate virtual environment
+python -m venv venv
+# On Windows:
+venv\Scripts\activate
+# On Linux/macOS:
+source venv/bin/activate
+
+# 3. Install dependencies
+pip install -r requirements.txt
+
+# 4. Launch Streamlit application
+streamlit run app.py
+```
+
+The application will launch in your browser at `http://localhost:8501`.
+
+---
+
+## Cloud Deployment
+
+This repository is optimized for deployment on **Streamlit Community Cloud**:
+- **Main file path:** `app.py`
+- **Branch:** `main`
+- **Python version:** 3.10+
+- **Live Deployment URL:** [https://sohailahmed-bsrh-unsupervised-deep-learning-pipeline-app-butzaj.streamlit.app/](https://sohailahmed-bsrh-unsupervised-deep-learning-pipeline-app-butzaj.streamlit.app/)
+
+---
+
+## Author & Engineering Attribution
+
+**Sohail Ahmed**  
+AI & Data Science Engineer  
+- **GitHub:** [@sohailahmed-bsrh](https://github.com/sohailahmed-bsrh)  
+- **Portfolio:** [sohailahmed.devsil.com](https://sohailahmed.devsil.com)  
+- **LinkedIn:** [sohail-ahmed-bsrh](https://linkedin.com/in/sohail-ahmed-bsrh)

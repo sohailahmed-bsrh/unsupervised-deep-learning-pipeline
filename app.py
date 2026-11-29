@@ -14,7 +14,7 @@ from sklearn.metrics import silhouette_score
 # ---------------------------------------------------------
 st.set_page_config(
     page_title="Unsupervised ML & Customer Segmentation Pipeline | Sohail Ahmed",
-    page_icon="🧩",
+    page_icon=None,
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -67,7 +67,7 @@ df_raw = load_data()
 # Sidebar Navigation & Clustering Controls
 # ---------------------------------------------------------
 st.sidebar.image("https://images.unsplash.com/photo-1557804506-669a67965ba0?w=400&q=80", use_container_width=True)
-st.sidebar.title("🧩 Unsupervised Pipeline")
+st.sidebar.title("Unsupervised Learning Pipeline")
 st.sidebar.markdown("**Portfolio Project by Sohail Ahmed**")
 st.sidebar.markdown("---")
 
@@ -113,10 +113,10 @@ st.markdown("---")
 # Tabs Structure
 # ---------------------------------------------------------
 tab1, tab2, tab3, tab4 = st.tabs([
-    "📊 Behavioral Cluster Visualizer",
-    "🎯 Live Customer Segment Classifier",
-    "📈 Elbow Curve & Silhouette Optimization",
-    "📖 Methodology & Architecture"
+    "Behavioral Cluster Visualizer",
+    "Customer Segment Classifier",
+    "Elbow Curve & Silhouette Optimization",
+    "Methodology & Architecture"
 ])
 
 # ---------------------------------------------------------
@@ -185,7 +185,7 @@ with tab2:
         scaled_input = scaler.transform([[in_income, in_spend]])
         pred_cluster = kmeans.predict(scaled_input)[0]
         
-        st.success(f"🎯 **Customer Assigned to:** `Segment {pred_cluster+1}`")
+        st.success(f"**Customer Assigned to:** `Segment {pred_cluster+1}`")
 
         if in_income > 70 and in_spend > 60:
             st.markdown("""
